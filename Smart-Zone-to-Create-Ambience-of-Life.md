@@ -15,3 +15,6 @@ Game AI Pro 2, p93
   - Behaviors
 
 behavior はTimelineによってコントロールされる
+
+プライオリティ
+
