@@ -13,3 +13,5 @@ Game AI Pro 2, p93
   - Triggers
   - Roles
   - Behaviors
+
+behavior はTimelineによってコントロールされる
